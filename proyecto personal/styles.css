@@ -1,0 +1,74 @@
+.Titulo {
+    color: #68462f;
+    font-size: 5em;
+    text-align: center;
+    margin-top: 100px;
+}
+.Texto {
+    color: #523726;
+    font-size: 2em;
+    text-align: center;
+}
+.Subtitulo {
+    color: #68462f;
+    font-size: 3em;
+    text-align: center;
+}
+
+.Imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+
+    background:linear-gradient(to right, #ffe9d5,#ffcb94);
+    padding: 0px 0px;
+}
+.navbar a {
+    margin-left: 90px;
+    text-decoration: none;
+    color: rgb(141, 72, 72);
+}
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 2em;
+    font-weight: bold;
+    color: #b87f59;
+    margin-left: 80px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.caja {
+    background: rgb(167, 143, 108);
+    padding: 10px;
+    margin: 30px auto;
+    width: 40%;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.Final
+{
+    color: #523726;
+    font-size: 6em;
+    text-align: center;
+}
